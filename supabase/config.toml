@@ -1,0 +1,2 @@
+[functions.gemini-image-edit]
+verify_jwt = true
